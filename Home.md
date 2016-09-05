@@ -4,4 +4,4 @@ link to diff page
 [[roadmap]]
 
 Link to diff page section
-[[link|roadmap#item 2]]
+[[link|roadmap#header2]]
